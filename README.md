@@ -64,6 +64,7 @@ Evaluated using:
 - R²
 - Adjusted R²
 - RMSE
+- MAE
 - Residual diagnostics
 - VIF (multicollinearity)
 
@@ -76,7 +77,8 @@ Evaluated using:
 | Train R² | ~0.79 |
 | Test R² | ~0.77 |
 | Adjusted R² | ~0.77 |
-| RMSE | ~₹43 Lakhs |
+| RMSE | ~Rs.43 Lakhs |
+| MAE | ~Rs.20 Lakhs|
 
 Train and test scores are close → **good generalization**.
 
@@ -116,7 +118,6 @@ A few high-end properties remain — intentionally kept to reflect reality.
 - Log-transform target to reduce heteroscedasticity
 - Try Ridge / Lasso regularization
 - Better handling of luxury outliers
-- Build Streamlit / Flask web app
 - Cross-validation comparison with other models
 
 ---
